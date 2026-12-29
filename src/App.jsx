@@ -7,7 +7,6 @@ import Framework from './components/Framework.jsx';
 import Industries from './components/Industries.jsx';
 import CaseStudies from './components/CaseStudies.jsx';
 import WhyUppstride from './components/WhyUppstride.jsx';
-import Insights from './components/Insights.jsx';
 import FAQ from './components/FAQ.jsx';
 import CTA from './components/CTA.jsx';
 import Footer from './components/Footer.jsx';
@@ -23,7 +22,6 @@ export default function App() {
       <Industries />
       <CaseStudies />
       <WhyUppstride />
-      <Insights />
       <FAQ />
       <CTA />
       <Footer />

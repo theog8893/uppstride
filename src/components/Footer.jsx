@@ -1,4 +1,4 @@
-import { Linkedin, Mail, ArrowUpRight } from 'lucide-react';
+import { Mail, ArrowUpRight } from 'lucide-react';
 
 const industries = [
   'D2C',
@@ -9,11 +9,11 @@ const industries = [
   'Travel',
 ];
 
-const insights = [
-  'Growth Strategy',
-  'Go-To-Market',
-  'Customer Acquisition',
-  'AI for Growth',
+const explore = [
+  { label: 'Solutions', href: '#solutions' },
+  { label: 'Case Studies', href: '#case-studies' },
+  { label: 'About', href: '#about' },
+  { label: 'FAQ', href: '#faq' },
 ];
 
 export default function Footer() {
@@ -35,9 +35,6 @@ export default function Footer() {
               <a href="mailto:hello@uppstride.com" className="text-slate-400 hover:text-blue-500">
                 <Mail size={20} />
               </a>
-              <a href="https://www.linkedin.com" target="_blank" rel="noreferrer" className="text-slate-400 hover:text-blue-500">
-                <Linkedin size={20} />
-              </a>
             </div>
           </div>
 
@@ -46,7 +43,7 @@ export default function Footer() {
             <ul className="mt-5 space-y-3">
               {industries.map((item) => (
                 <li key={item}>
-                  <a href={'/industries/' + item.toLowerCase().replace(/\s+/g,'-')} className="text-slate-400 hover:text-white">
+                  <a href="#industries" className="text-slate-400 hover:text-white">
                     {item}
                   </a>
                 </li>
@@ -55,12 +52,12 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="font-semibold text-white">Insights</h4>
+            <h4 className="font-semibold text-white">Explore</h4>
             <ul className="mt-5 space-y-3">
-              {insights.map((item) => (
-                <li key={item}>
-                  <a href="/insights" className="text-slate-400 hover:text-white">
-                    {item}
+              {explore.map((item) => (
+                <li key={item.label}>
+                  <a href={item.href} className="text-slate-400 hover:text-white">
+                    {item.label}
                   </a>
                 </li>
               ))}
@@ -89,11 +86,6 @@ export default function Footer() {
           <p className="text-sm text-slate-500">
             © {new Date().getFullYear()} Uppstride. All rights reserved.
           </p>
-
-          <div className="flex gap-6 text-sm">
-            <a href="/privacy" className="text-slate-500 hover:text-white">Privacy Policy</a>
-            <a href="/terms" className="text-slate-500 hover:text-white">Terms of Service</a>
-          </div>
         </div>
       </div>
     </footer>
