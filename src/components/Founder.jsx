@@ -14,7 +14,7 @@ const roles = [
   {
     company: 'Yatra',
     title: 'General Manager, New Businesses',
-    detail: 'Ran the ₹1,200 Cr GMV ground transport category and built the homestays category.',
+    detail: 'Led business lines worth ₹2,500 Cr in GMV, including ground transport, and built the homestays category.',
   },
   {
     company: 'Wheelseye',
@@ -55,8 +55,8 @@ export default function Founder() {
 
           <p className="mt-6 text-lg leading-8 text-slate-600">
             Manish has spent 15+ years growing consumer internet, fintech, travel
-            and D2C businesses, both as an operator inside the company and as a
-            founder. Work since 2024 has centred on advising early-stage startups
+            and D2C businesses, both as an operator with P&L responsibility of more
+            than ₹2,000 Cr and as a founder. Work since 2024 has centred on advising early-stage startups
             across fintech, D2C and SaaS on go-to-market, acquisition and retention.
           </p>
 
