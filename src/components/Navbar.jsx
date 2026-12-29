@@ -5,7 +5,6 @@ const navItems = [
   { label: 'Solutions', href: '#solutions' },
   { label: 'Industries', href: '#industries' },
   { label: 'Case Studies', href: '#case-studies' },
-  { label: 'Insights', href: '#insights' },
   { label: 'About', href: '#about' },
 ];
 

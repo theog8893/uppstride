@@ -27,10 +27,10 @@ vercel
 Follow the prompts; it will detect the Vite setup automatically.
 
 ## Section order on the page (src/App.jsx)
-Navbar → Hero → Problems → Solutions → Framework → Industries →
-CaseStudies → WhyUppstride → Insights → FAQ → CTA → Footer
+Navbar → Hero → Founder → Problems → Solutions → Framework → Industries →
+CaseStudies → WhyUppstride → FAQ → CTA → Footer
 
-Reorder by editing the JSX in `src/App.jsx`.
+Reorder by editing the JSX in `src/App.jsx`. `Insights.jsx` is kept but not shown until its articles are published.
 
 ## Notes
 - Update the placeholder Calendly link (`https://calendly.com/your-link`) in `CTA.jsx` and `Footer.jsx` before deploying.
