@@ -30,7 +30,7 @@ export default function Hero() {
           </h1>
 
           <p className='mt-6 text-2xl font-semibold text-slate-300'>
-            For businesses from ₹10–100 Cr to ₹100–1000 Cr.
+            For businesses from ₹10 Cr to ₹1000 Cr.
           </p>
 
           <p className='mt-6 max-w-3xl text-lg leading-8 text-slate-300'>

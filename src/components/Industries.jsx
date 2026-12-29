@@ -75,7 +75,7 @@ export default function Industries() {
           </h2>
 
           <p className="mt-6 text-lg leading-8 text-slate-600">
-            Our diagnose-prioritise-execute approach isn't industry-specific —
+            Our diagnose-prioritise-execute approach isn't industry-specific;
             it's grounded in commercial fundamentals that hold across sectors.
             That's let us take on growth and execution mandates across
             consumer internet, D2C, marketplaces, fintech, travel, healthcare

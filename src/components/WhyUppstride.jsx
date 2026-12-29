@@ -44,7 +44,7 @@ export default function WhyUppstride() {
             </h2>
 
             <p className="mt-6 text-lg leading-8 text-slate-600">
-              Uppstride was founded on a simple belief—business growth cannot be
+              Uppstride was founded on a simple belief: business growth cannot be
               solved through marketing alone, and strategy without execution is
               just a slide deck. We work as an embedded partner across strategy,
               customer acquisition, product, operations, marketplaces and

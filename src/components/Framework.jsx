@@ -50,7 +50,7 @@ export default function Framework() {
           </h2>
 
           <p className="mt-6 text-lg leading-8 text-slate-600">
-            Every engagement follows a simple but rigorous operating model—
+            Every engagement follows a simple but rigorous operating model:
             understand the business, focus on the highest-impact opportunities,
             execute with discipline and continuously optimise based on data.
           </p>
