@@ -39,7 +39,7 @@ export default function CaseStudies() {
           </h2>
 
           <p className="mt-6 text-lg leading-8 text-slate-300">
-            Our work focuses on solving business problems—not just running campaigns.
+            Our work focuses on solving business problems, not just running campaigns.
             Every engagement is measured through commercial outcomes such as revenue,
             profitability, customer acquisition, retention and operational efficiency.
           </p>
