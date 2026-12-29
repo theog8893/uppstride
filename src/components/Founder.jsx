@@ -33,6 +33,14 @@ export default function Founder() {
     <section id="founder" className="bg-slate-50 py-24">
       <div className="mx-auto grid max-w-7xl gap-14 px-6 lg:grid-cols-2">
         <div>
+          <img
+            src="/manish-kumar-bansal.jpg"
+            alt="Manish Kumar Bansal"
+            width="680"
+            height="739"
+            className="mb-8 h-48 w-48 rounded-3xl object-cover object-top"
+          />
+
           <p className="text-sm font-semibold uppercase tracking-widest text-blue-600">
             Who You Work With
           </p>
