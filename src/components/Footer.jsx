@@ -1,4 +1,4 @@
-import { Mail, ArrowUpRight } from 'lucide-react';
+import { Linkedin, Mail, ArrowUpRight } from 'lucide-react';
 
 const industries = [
   'D2C',
@@ -34,6 +34,9 @@ export default function Footer() {
             <div className="mt-6 flex gap-4">
               <a href="mailto:hello@uppstride.com" className="text-slate-400 hover:text-blue-500">
                 <Mail size={20} />
+              </a>
+              <a href="https://www.linkedin.com/in/manish-kumar-bansal" target="_blank" rel="noopener noreferrer" aria-label="Manish on LinkedIn" className="text-slate-400 hover:text-blue-500">
+                <Linkedin size={20} />
               </a>
             </div>
           </div>

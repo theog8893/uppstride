@@ -1,6 +1,7 @@
 import { Analytics } from '@vercel/analytics/react';
 import Navbar from './components/Navbar.jsx';
 import Hero from './components/Hero.jsx';
+import Founder from './components/Founder.jsx';
 import Problems from './components/Problems.jsx';
 import Solutions from './components/Solutions.jsx';
 import Framework from './components/Framework.jsx';
@@ -16,6 +17,7 @@ export default function App() {
     <div className="min-h-screen bg-slate-950">
       <Navbar />
       <Hero />
+      <Founder />
       <Problems />
       <Solutions />
       <Framework />
