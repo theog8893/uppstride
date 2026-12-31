@@ -2,8 +2,8 @@ import { Linkedin } from 'lucide-react';
 
 const results = [
   ['₹2,000 Cr+', 'P&L responsibility'],
-  ['4 to 40', 'growth team built at Tickertape'],
-  ['25%', 'lift in renewals at Wheelseye'],
+  ['1M to 10M', 'app users at Tickertape'],
+  ['10x', 'monthly GMV growth for a D2C client'],
 ];
 
 const roles = [
@@ -11,31 +11,44 @@ const roles = [
     company: 'Tickertape',
     title: 'VP, Growth',
     detail:
-      'Grew acquisition 20% month on month and built the team across performance marketing, lifecycle, content, SEO, partnerships and analytics.',
+      'Grew users 20% month on month for four quarters, from 1M to 10M app users, and daily active users from 250K to 750K. Built the growth team from 4 to 40 people.',
   },
   {
     company: 'Yatra',
     title: 'General Manager, New Businesses',
     detail:
-      'Led business lines worth ₹2,500 Cr in GMV, built the homestays category and expanded offline through franchise stores.',
+      'Delivered more than ₹2,500 Cr in GMV over two years across bus, trains, cabs and homestays in 15 strategic cities. Reached break-even with 10% growth and cross-selling.',
   },
   {
     company: 'Zomato',
     title: 'AVP, Growth Initiatives',
     detail:
-      'Led growth programmes with city teams across India, tested new categories and managed the IPL sponsorship campaign.',
+      'Drove category growth with city, product and marketing teams. Owned app acquisition and media buying, balancing brand building with ROI.',
   },
   {
-    company: 'Wheelseye',
+    company: 'WheelsEye',
     title: 'Associate Director, Growth & Retention',
     detail:
-      'Launched credit and FASTag products with partners and worked with a 1,000-member field sales team on upselling.',
+      'Added 10% incremental acquisition through new categories and field team monitoring tools. Lifted renewals by 25% through product and pricing changes.',
   },
   {
     company: 'The Original Goodness',
     title: 'Founder & CEO',
     detail:
-      'Took a clean-label D2C brand from concept to market, covering product, supply chain, Amazon and exports to the UK and Europe.',
+      'Built a clean-label D2C food brand from zero to more than ₹10 lakh in monthly revenue within six months.',
+  },
+];
+
+const clients = [
+  {
+    type: 'D2C brand',
+    result: '₹20 lakh to ₹2 Cr a month',
+    detail: 'Grew GMV 10x across its own website and marketplaces.',
+  },
+  {
+    type: 'B2B company',
+    result: '$4M in new contract value',
+    detail: 'Added in six months through network-led sales.',
   },
 ];
 
@@ -123,6 +136,19 @@ export default function Founder() {
             </ul>
           </li>
         </ul>
+
+        <div className="mt-8 border-t border-slate-300 pt-10">
+          <h3 className="text-2xl font-bold text-slate-900">Recent client work</h3>
+          <div className="mt-6 grid gap-6 md:grid-cols-2">
+            {clients.map((client) => (
+              <div key={client.type} className="rounded-3xl bg-blue-600 p-8 text-white">
+                <p className="font-semibold text-blue-100">{client.type}</p>
+                <p className="mt-2 text-3xl font-bold">{client.result}</p>
+                <p className="mt-3 leading-7 text-blue-50">{client.detail}</p>
+              </div>
+            ))}
+          </div>
+        </div>
       </div>
     </section>
   );

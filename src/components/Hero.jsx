@@ -9,7 +9,7 @@ const stats = [
 
 const companies = [
   'Haanum', 'Beaatho', 'P&G', 'Pepsi', 'Bambrew', 'Osfin.ai', 'Zomato',
-  'Tickertape', 'Tripole', 'Yatra', 'Sangeetha Mobiles', 'AmPm', 'Wheelseye',
+  'Tickertape', 'Tripole', 'Yatra', 'Sangeetha Mobiles', 'AmPm', 'WheelsEye',
   'Lilly', 'Great Learning', 'Hotstar', 'Otto Money', 'Samsung',
 ];
 
@@ -51,7 +51,7 @@ export default function Hero() {
             <img src='/manish-kumar-bansal.jpg' alt='' width='56' height='56' className='h-14 w-14 rounded-full object-cover object-top' />
             <span>
               <span className='block font-semibold text-white'>Led by Manish Kumar Bansal</span>
-              <span className='block text-sm'>Previously at Tickertape, Zomato, Yatra and Wheelseye</span>
+              <span className='block text-sm'>Previously at Tickertape, Zomato, Yatra and WheelsEye</span>
             </span>
           </a>
         </div>

@@ -12,7 +12,7 @@ export const faqs = [
   {
     question: 'Who will I work with at Uppstride?',
     answer:
-      'You work with Manish Kumar Bansal, the founder, who has 15+ years of experience and has led growth at Tickertape, Zomato, Yatra and Wheelseye.',
+      'You work with Manish Kumar Bansal, the founder, who has 15+ years of experience and has led growth at Tickertape, Zomato, Yatra and WheelsEye.',
   },
   {
     question: 'How is Uppstride different from a marketing agency?',
