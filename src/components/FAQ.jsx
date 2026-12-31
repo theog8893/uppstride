@@ -1,30 +1,4 @@
-const faqs = [
-  {
-    question: 'Who is Uppstride best suited for?',
-    answer:
-      'We work with founders, leadership teams and growth-stage businesses looking to accelerate revenue, improve GTM execution and build repeatable growth systems.'
-  },
-  {
-    question: 'How is Uppstride different from a marketing agency?',
-    answer:
-      'We focus on business outcomes first. Marketing is only one lever. We also work on GTM, pricing, customer acquisition, marketplaces, AI adoption and operating rhythms.'
-  },
-  {
-    question: 'Do you work as a Fractional CGO or Growth Advisor?',
-    answer:
-      'Yes. We partner closely with leadership teams through advisory, fractional leadership and execution-focused consulting engagements.'
-  },
-  {
-    question: 'Which industries do you work with?',
-    answer:
-      'We work across D2C, Consumer Tech, SaaS, Marketplaces, FinTech, Healthcare, Travel and other high-growth businesses. Our approach is built on commercial fundamentals that apply across sectors, rather than a single-industry playbook.'
-  },
-  {
-    question: 'How do engagements typically begin?',
-    answer:
-      'Every engagement starts with a Growth Audit to identify bottlenecks, prioritise opportunities and define a practical roadmap.'
-  }
-];
+import { faqs } from '../faqs.js';
 
 export default function FAQ() {
   return (
