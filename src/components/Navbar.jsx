@@ -27,7 +27,7 @@ export default function Navbar() {
           ))}
         </nav>
 
-        <a href='https://cal.com/manish-bansal' target='_blank' rel='noopener noreferrer' className='hidden md:inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-blue-600 to-emerald-500 px-5 py-2.5 text-sm font-semibold text-white transition hover:opacity-90'>
+        <a href='https://cal.com/manish-bansal/45min' target='_blank' rel='noopener noreferrer' className='hidden md:inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-blue-600 to-emerald-500 px-5 py-2.5 text-sm font-semibold text-white transition hover:opacity-90'>
           Book Growth Audit
           <ArrowRight size={16} />
         </a>
@@ -45,7 +45,7 @@ export default function Navbar() {
                 {item.label}
               </a>
             ))}
-            <a href='https://cal.com/manish-bansal' target='_blank' rel='noopener noreferrer' className='mt-4 inline-flex justify-center items-center gap-2 rounded-full bg-gradient-to-r from-blue-600 to-emerald-500 px-5 py-3 font-semibold text-white'>
+            <a href='https://cal.com/manish-bansal/45min' target='_blank' rel='noopener noreferrer' className='mt-4 inline-flex justify-center items-center gap-2 rounded-full bg-gradient-to-r from-blue-600 to-emerald-500 px-5 py-3 font-semibold text-white'>
               Book Growth Audit
               <ArrowRight size={16}/>
             </a>

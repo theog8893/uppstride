@@ -74,7 +74,7 @@ export default function Footer() {
             </p>
 
             <a
-              href="https://cal.com/manish-bansal"
+              href="https://cal.com/manish-bansal/45min"
               target="_blank"
               rel="noopener noreferrer"
               className="mt-6 inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-blue-600 to-emerald-500 px-5 py-3 font-semibold text-white transition hover:opacity-90"
