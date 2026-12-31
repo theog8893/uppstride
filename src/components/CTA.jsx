@@ -22,7 +22,7 @@ export default function CTA() {
 
           <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
             <a
-              href="https://cal.com/manish-bansal"
+              href="https://cal.com/manish-bansal/45min"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-blue-600 to-emerald-500 px-8 py-4 font-semibold text-white transition hover:opacity-90"

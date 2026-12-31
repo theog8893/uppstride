@@ -38,7 +38,7 @@ export default function Hero() {
           </p>
 
           <div className='mt-10 flex flex-wrap gap-4'>
-            <a href='https://cal.com/manish-bansal' target='_blank' rel='noopener noreferrer' className='inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-blue-600 to-emerald-500 px-7 py-3.5 font-semibold text-white transition hover:opacity-90'>
+            <a href='https://cal.com/manish-bansal/45min' target='_blank' rel='noopener noreferrer' className='inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-blue-600 to-emerald-500 px-7 py-3.5 font-semibold text-white transition hover:opacity-90'>
               Book Growth Audit <ArrowRight size={18}/>
             </a>
 
