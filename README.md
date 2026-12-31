@@ -27,11 +27,11 @@ vercel
 Follow the prompts; it will detect the Vite setup automatically.
 
 ## Section order on the page (src/App.jsx)
-Navbar → Hero → Founder → Problems → Solutions → Framework → Industries →
-CaseStudies → WhyUppstride → FAQ → CTA → Footer
+Navbar → Hero → Problems → Solutions → Framework → Offers → Industries →
+CaseStudies → Founder → WhyUppstride → FAQ → CTA → Footer
 
 Reorder by editing the JSX in `src/App.jsx`. `Insights.jsx` is kept but not shown until its articles are published.
 
 ## Notes
-- Update the placeholder Calendly link (`https://calendly.com/your-link`) in `CTA.jsx` and `Footer.jsx` before deploying.
+- `npm run build` also writes the text of `/`, `/privacy` and `/terms` into static HTML (`scripts/prerender.mjs`), so crawlers can read it without JavaScript.
 - Icons come from `lucide-react`, already listed in `package.json`.

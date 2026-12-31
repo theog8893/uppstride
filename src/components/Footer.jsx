@@ -10,10 +10,12 @@ const industries = [
 ];
 
 const explore = [
-  { label: 'Solutions', href: '#solutions' },
-  { label: 'Case Studies', href: '#case-studies' },
-  { label: 'About', href: '#about' },
-  { label: 'FAQ', href: '#faq' },
+  { label: 'Solutions', href: '/#solutions' },
+  { label: 'Case Studies', href: '/#case-studies' },
+  { label: 'Offers', href: '/#offers' },
+  { label: 'Founder', href: '/#founder' },
+  { label: 'About', href: '/#about' },
+  { label: 'FAQ', href: '/#faq' },
 ];
 
 export default function Footer() {
@@ -46,7 +48,7 @@ export default function Footer() {
             <ul className="mt-5 space-y-3">
               {industries.map((item) => (
                 <li key={item}>
-                  <a href="#industries" className="text-slate-400 hover:text-white">
+                  <a href="/#industries" className="text-slate-400 hover:text-white">
                     {item}
                   </a>
                 </li>
@@ -86,9 +88,14 @@ export default function Footer() {
         </div>
 
         <div className="mt-14 border-t border-white/10 pt-8 flex flex-col gap-4 md:flex-row md:justify-between">
-          <p className="text-sm text-slate-500">
-            © {new Date().getFullYear()} Uppstride. All rights reserved.
+          <p className="text-sm text-slate-400">
+            © <span suppressHydrationWarning>{new Date().getFullYear()}</span> Uppstride, a brand of Stratos Global Solutions Pvt Ltd.
           </p>
+
+          <div className="flex shrink-0 gap-6 text-sm">
+            <a href="/privacy" className="text-slate-400 hover:text-white">Privacy Policy</a>
+            <a href="/terms" className="text-slate-400 hover:text-white">Terms of Service</a>
+          </div>
         </div>
       </div>
     </footer>

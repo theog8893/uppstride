@@ -2,10 +2,11 @@ import { useState } from 'react';
 import { Menu, X, ArrowRight } from 'lucide-react';
 
 const navItems = [
-  { label: 'Solutions', href: '#solutions' },
-  { label: 'Industries', href: '#industries' },
-  { label: 'Case Studies', href: '#case-studies' },
-  { label: 'About', href: '#about' },
+  { label: 'Solutions', href: '/#solutions' },
+  { label: 'Offers', href: '/#offers' },
+  { label: 'Industries', href: '/#industries' },
+  { label: 'Case Studies', href: '/#case-studies' },
+  { label: 'Founder', href: '/#founder' },
 ];
 
 export default function Navbar() {
