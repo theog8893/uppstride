@@ -23,7 +23,7 @@ const roles = [
     company: 'Zomato',
     title: 'AVP, Growth Initiatives',
     detail:
-      'Drove category growth with city, product and marketing teams. Owned app acquisition and media buying, balancing brand building with ROI.',
+      'Drove ₹1,000 Cr+ category revenue with city, product and marketing teams. Owned app acquisition and media buying, balancing brand building with ROI.',
   },
   {
     company: 'WheelsEye',
